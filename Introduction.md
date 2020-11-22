@@ -1,11 +1,15 @@
-## L'application se commpose de deux grandes parties 
-### la premiere est le Client ./Client
-Dans cette partie on a les fichiers nécessaires pour le front End c'est à dire tous les fichiers
-qui ont en relation avec l'interface web ./Client/Php
-ainsi que la base de données ./Client/DB
-### La deuxieme partie Serveur ./Serveur se compose de deux grandes parties
-La premiere c'est la partie python où on a tous les fichiers de lacquisition ./Serveur/Acquisition/acquisition.py ce fichier permet 
-la génération des valeurs aléatoires dans un fichier nommé ./temperature.txt
-et on a aussi le fichier ./Serveur/main.py c'est celui qui gere le processus d'insertion des données dans la base de données
-l'application s'execute une fois la carte raspberry est branché parce qu'on a ajouté le main.py dans le crontab
-pour qu'il s'execute periodiquement l'interface Web aussi se met à jour une fois une valeur s'ajooute dans la base de données
+# Architecture Client-Serveur
+ Cette aarchitecture désigne un mode de communication entre plusieurs ordinateurs d'un réseau qui distingue un ou plusieurs postes clients du serveur : chaque logiciel client peut envoyer des requêtes à un serveur. Un serveur peut être spécialisé en serveur d'applications, de fichiers, de terminaux, ou encore de messagerie électronique.
+### Caractéristiques d'un serveur :
+
+    il est passif (ou maître) ;
+    il est à l'écoute, prêt à répondre aux requêtes envoyées par des clients ;
+    dès qu'une requête lui parvient, il la traite et envoie une réponse.
+
+### Caractéristiques d'un client :
+
+    il est actif (ou esclave) ;
+    il envoie des requêtes au serveur ;
+    il attend et reçoit les réponses du serveur.
+
+Le client et le serveur doivent bien sûr utiliser le même protocole de communication. Un serveur est généralement capable de servir plusieurs clients simultanément.
